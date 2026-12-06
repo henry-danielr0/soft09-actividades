@@ -1,0 +1,44 @@
+<!doctype html> 
+<html lang="es"> 
+<head> 
+<meta charset="utf-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1"> 
+<title>SOFT-09 Actividades</title> 
+<link rel="stylesheet" href="css/estilos.css"> 
+</head> 
+<body> 
+<main class="contenedor"> 
+<h1>Actividades universitarias</h1> 
+<p class="introduccion"> 
+Registre una actividad y consulte las actividades almacenadas.
+  </p> 
+ 
+    <section class="panel"> 
+      <h2>Nueva actividad</h2> 
+      <form id="formActividad"> 
+        <label for="nombre">Nombre</label> 
+        <input id="nombre" name="nombre" type="text" minlength="3" maxlength="100" required> 
+ 
+        <label for="categoria">Categoría</label> 
+        <input id="categoria" name="categoria" type="text" minlength="3" maxlength="50" 
+required> 
+ 
+        <label for="fecha">Fecha</label> 
+        <input id="fecha" name="fecha" type="date" required> 
+ 
+        <button id="btnRegistrar" type="submit">Registrar actividad</button> 
+      </form> 
+      <p id="mensaje" class="mensaje" aria-live="polite"></p> 
+    </section> 
+ 
+    <section class="panel"> 
+      <h2>Actividades registradas</h2> 
+      <div id="listaActividades"></div> 
+    </section> 
+  </main> 
+ 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> 
+  <script src="js/config.js"></script> 
+  <script src="js/app.js"></script> 
+</body> 
+</html>
